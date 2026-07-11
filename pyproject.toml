@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rrfuse"
+version = "0.1.0"
+description = "Combine ranked lists from several retrievers without trusting their score scales (pure stdlib): Reciprocal Rank Fusion (scale-invariant), Pareto / nondominated fusion, calibrated score fusion, plus Borda / CombSUM / CombMNZ and nDCG / Kendall-tau. Validated on known relevance — RRF beats the average ranker and is immune to rescaling that fools naive score-averaging."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["reciprocal-rank-fusion", "rrf", "rank-fusion", "retrieval", "rag",
+            "hybrid-search", "pareto", "ensemble", "ranking", "ndcg"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[project.scripts]
+rrfuse = "rrfuse.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["rrfuse"]
