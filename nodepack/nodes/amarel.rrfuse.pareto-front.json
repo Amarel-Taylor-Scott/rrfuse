@@ -1,0 +1,52 @@
+{
+  "capabilities": [
+    "ranking.pareto-front"
+  ],
+  "description": "Expose the nondominated item front across multiple rankers.",
+  "determinism": "deterministic",
+  "effects": [],
+  "entrypoint": "rrfuse.ung_nodes:rank_pareto_front",
+  "failure_modes": [],
+  "id": "amarel.rrfuse.pareto-front",
+  "idempotency": "idempotent",
+  "implementation_digest": "sha256:cf7ec4bd574c672a4c62b47ec8a50feb008e17e8027a6f5c0e2963a4ba9bff32",
+  "inputs": [
+    {
+      "cardinality": "one",
+      "description": "Best-first ranked item lists, one per ranker.",
+      "name": "rankings",
+      "type": {
+        "id": "amarel.rankings",
+        "media_type": "application/json",
+        "schema_digest": "",
+        "units": "",
+        "version": "1"
+      }
+    }
+  ],
+  "invariants": [],
+  "model_version": "0.2",
+  "outputs": [
+    {
+      "cardinality": "one",
+      "description": "Nondominated items, stable by best summed rank.",
+      "name": "items",
+      "type": {
+        "id": "amarel.strings",
+        "media_type": "application/json",
+        "schema_digest": "",
+        "units": "",
+        "version": "1"
+      }
+    }
+  ],
+  "parameters": [],
+  "permissions": [],
+  "postconditions": [],
+  "preconditions": [],
+  "resources": [],
+  "runtime": "python",
+  "source": "rrfuse/ung_nodes.py",
+  "verifier": "",
+  "version": "1.0.0"
+}

@@ -1,0 +1,206 @@
+{
+  "admission_model_version": "0.1",
+  "all_admitted": true,
+  "candidate_total": 10,
+  "decision_total": 60,
+  "harness": {
+    "id": "harness.nodepacker",
+    "version": "0.1.0"
+  },
+  "node_count": 6,
+  "nodes": [
+    {
+      "admitted": true,
+      "admitted_candidates": [
+        "candidate.amarel.rrfuse.fuse-rrf.k-20-91e70a5dfee0",
+        "candidate.amarel.rrfuse.fuse-rrf.k-60-c338e1f2f822"
+      ],
+      "admitted_space_digest": "sha256:a775efa4152735c64eeddf938312c2d13c56df7de57e1f304815440517baad26",
+      "decisions_examined": 10,
+      "foreign_rejection_count": 8,
+      "foreign_rejection_reasons": [
+        "implementation requires undeclared inputs: ranking, relevance",
+        "implementation requires undeclared inputs: ranking_a, ranking_b",
+        "implementation requires undeclared inputs: scores",
+        "missing capabilities: ranking.fuse-reciprocal",
+        "missing input port rankings",
+        "missing output port ranking"
+      ],
+      "node_id": "amarel.rrfuse.fuse-rrf",
+      "node_spec_digest": "sha256:2adb6e7d17ebdc58aa582e18694bb735a1c57df9cc0b7a10db45fa2cda03024b",
+      "node_version": "1.0.0",
+      "own_candidates": [
+        "candidate.amarel.rrfuse.fuse-rrf.k-20-91e70a5dfee0",
+        "candidate.amarel.rrfuse.fuse-rrf.k-60-c338e1f2f822"
+      ],
+      "own_rejections": [],
+      "slot_capabilities": [
+        "ranking.fuse-reciprocal"
+      ],
+      "template_digest": "sha256:b6e35132db63179bd89a14e7f19fbc711e7f219f1fb27ec8d7162309bde0b456",
+      "template_id": "template.amarel.rrfuse.fuse-rrf"
+    },
+    {
+      "admitted": true,
+      "admitted_candidates": [
+        "candidate.amarel.rrfuse.fuse-borda.default"
+      ],
+      "admitted_space_digest": "sha256:a1978ba7d96fb5bb5c56aa0aba40c67e1f7d0ef1e012826119d53c2627237e31",
+      "decisions_examined": 10,
+      "foreign_rejection_count": 9,
+      "foreign_rejection_reasons": [
+        "implementation requires undeclared inputs: ranking, relevance",
+        "implementation requires undeclared inputs: ranking_a, ranking_b",
+        "implementation requires undeclared inputs: scores",
+        "missing capabilities: ranking.fuse-borda",
+        "missing input port rankings",
+        "missing output port ranking"
+      ],
+      "node_id": "amarel.rrfuse.fuse-borda",
+      "node_spec_digest": "sha256:71128b0fc31e6b3a98213cd5b654bf6dcd1f2835d9fa1d82d0e971d58a3853e0",
+      "node_version": "1.0.0",
+      "own_candidates": [
+        "candidate.amarel.rrfuse.fuse-borda.default"
+      ],
+      "own_rejections": [],
+      "slot_capabilities": [
+        "ranking.fuse-borda"
+      ],
+      "template_digest": "sha256:8eec358c1f802dc974e72899053b94346a720aa62b32b1be4b27cc0d39e3bc94",
+      "template_id": "template.amarel.rrfuse.fuse-borda"
+    },
+    {
+      "admitted": true,
+      "admitted_candidates": [
+        "candidate.amarel.rrfuse.pareto-front.default"
+      ],
+      "admitted_space_digest": "sha256:9bf3f9425e9aa85364c5f7d891ea1c694cc1e3c8f7554c85e7a7258a5d69dce4",
+      "decisions_examined": 10,
+      "foreign_rejection_count": 9,
+      "foreign_rejection_reasons": [
+        "implementation requires undeclared inputs: ranking, relevance",
+        "implementation requires undeclared inputs: ranking_a, ranking_b",
+        "implementation requires undeclared inputs: scores",
+        "missing capabilities: ranking.pareto-front",
+        "missing input port rankings",
+        "missing output port items"
+      ],
+      "node_id": "amarel.rrfuse.pareto-front",
+      "node_spec_digest": "sha256:fae25315de671d49c11f903513bd5ec5f1c491990245847fe13cad9f51015ece",
+      "node_version": "1.0.0",
+      "own_candidates": [
+        "candidate.amarel.rrfuse.pareto-front.default"
+      ],
+      "own_rejections": [],
+      "slot_capabilities": [
+        "ranking.pareto-front"
+      ],
+      "template_digest": "sha256:03295b20862954a4a102ac70eecb524e6c1cb574a1ade646fcac6b9993e5b01f",
+      "template_id": "template.amarel.rrfuse.pareto-front"
+    },
+    {
+      "admitted": true,
+      "admitted_candidates": [
+        "candidate.amarel.rrfuse.calibrate-scores.method-minmax-79ccfb44e5b3",
+        "candidate.amarel.rrfuse.calibrate-scores.method-rank-ddeac21ec62c",
+        "candidate.amarel.rrfuse.calibrate-scores.method-zscore-07dd8e6b672f"
+      ],
+      "admitted_space_digest": "sha256:8b90e025b841d7dea67be85530b1b851b18cdeed8ce5284cff9fae239d17629d",
+      "decisions_examined": 10,
+      "foreign_rejection_count": 7,
+      "foreign_rejection_reasons": [
+        "implementation requires undeclared inputs: ranking, relevance",
+        "implementation requires undeclared inputs: ranking_a, ranking_b",
+        "implementation requires undeclared inputs: rankings",
+        "missing capabilities: scores.calibrate",
+        "missing input port scores",
+        "missing output port scores"
+      ],
+      "node_id": "amarel.rrfuse.calibrate-scores",
+      "node_spec_digest": "sha256:e887fb5cc9b90b2cd3c3e6e704f2a42339b6d49c766ad1d4147d2b00b963783b",
+      "node_version": "1.0.0",
+      "own_candidates": [
+        "candidate.amarel.rrfuse.calibrate-scores.method-minmax-79ccfb44e5b3",
+        "candidate.amarel.rrfuse.calibrate-scores.method-rank-ddeac21ec62c",
+        "candidate.amarel.rrfuse.calibrate-scores.method-zscore-07dd8e6b672f"
+      ],
+      "own_rejections": [],
+      "slot_capabilities": [
+        "scores.calibrate"
+      ],
+      "template_digest": "sha256:a14914bfb8b23346803e4383259f1b3d23a3e9d17daa2a907be4fee3e35610a9",
+      "template_id": "template.amarel.rrfuse.calibrate-scores"
+    },
+    {
+      "admitted": true,
+      "admitted_candidates": [
+        "candidate.amarel.rrfuse.measure-ndcg.k-10-adba8895650a",
+        "candidate.amarel.rrfuse.measure-ndcg.k-5-519b31b34b25"
+      ],
+      "admitted_space_digest": "sha256:dbe6515fd5fb09675bf660d7839b7861622787e390b68171d795928efad0e4e5",
+      "decisions_examined": 10,
+      "foreign_rejection_count": 8,
+      "foreign_rejection_reasons": [
+        "implementation requires undeclared inputs: ranking_a, ranking_b",
+        "implementation requires undeclared inputs: rankings",
+        "implementation requires undeclared inputs: scores",
+        "missing capabilities: ranking.measure-ndcg",
+        "missing input port ranking",
+        "missing input port relevance",
+        "missing output port score"
+      ],
+      "node_id": "amarel.rrfuse.measure-ndcg",
+      "node_spec_digest": "sha256:ff3ebaa818002d6a1f62d7a4d8ac4c5887e9605d1910b22281984970f1567ae1",
+      "node_version": "1.0.0",
+      "own_candidates": [
+        "candidate.amarel.rrfuse.measure-ndcg.k-10-adba8895650a",
+        "candidate.amarel.rrfuse.measure-ndcg.k-5-519b31b34b25"
+      ],
+      "own_rejections": [],
+      "slot_capabilities": [
+        "ranking.measure-ndcg"
+      ],
+      "template_digest": "sha256:f067131a2f44e32e81bf2c15cc737875c80b3dd77270a3059f54d4c3ef5e4271",
+      "template_id": "template.amarel.rrfuse.measure-ndcg"
+    },
+    {
+      "admitted": true,
+      "admitted_candidates": [
+        "candidate.amarel.rrfuse.measure-kendall-tau.default"
+      ],
+      "admitted_space_digest": "sha256:26b6dabe9e9dc56cf77b83f7f3bea25250f6b1ab4392c3822dcc26f88121e3cc",
+      "decisions_examined": 10,
+      "foreign_rejection_count": 9,
+      "foreign_rejection_reasons": [
+        "implementation requires undeclared inputs: ranking, relevance",
+        "implementation requires undeclared inputs: rankings",
+        "implementation requires undeclared inputs: scores",
+        "missing capabilities: ranking.measure-kendall-tau",
+        "missing input port ranking_a",
+        "missing input port ranking_b",
+        "missing output port score"
+      ],
+      "node_id": "amarel.rrfuse.measure-kendall-tau",
+      "node_spec_digest": "sha256:8dbe55e289d6de8d8bfd6977b3d5c2bdd8981a486754c4eed26297a77d352c5d",
+      "node_version": "1.0.0",
+      "own_candidates": [
+        "candidate.amarel.rrfuse.measure-kendall-tau.default"
+      ],
+      "own_rejections": [],
+      "slot_capabilities": [
+        "ranking.measure-kendall-tau"
+      ],
+      "template_digest": "sha256:36587327c3c5a417d32f1b9d8ef3d3596a07fda31efbd51dc55e8acd04feadff",
+      "template_id": "template.amarel.rrfuse.measure-kendall-tau"
+    }
+  ],
+  "pack_id": "amarel.rrfuse-node-pack",
+  "pack_version": "0.1.0",
+  "query_digest": "sha256:7a426ddf5769f627d2847a22ff6f99f6c247a8eef785557a8693da83c4e52e2a",
+  "receipt_digest": "sha256:9bc2aa160c5f34ea42a7c01697cded5259c63713be755808694e17f6b74c5f4c",
+  "registry_digest": "sha256:de696d1207272fd489fe0412b46483ceebe4dfa53f993c6de0c5f81dd5d35d90",
+  "registry_id": "registry.amarel.rrfuse",
+  "session_digest": "sha256:a4926866d244e52995f77e8a7f1667de5ab69ad551d744fa19191b2b4aa870c8",
+  "session_warnings": [],
+  "snapshot_digest": "sha256:7dd756245c8608077325749e6471fa93b8bd07bb0e6ec79307674e6b676361d5"
+}

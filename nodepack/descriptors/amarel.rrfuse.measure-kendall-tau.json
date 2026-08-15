@@ -1,0 +1,69 @@
+{
+  "actions": [
+    "ranking.measure-kendall-tau"
+  ],
+  "aliases": [
+    "ranking measure kendall tau"
+  ],
+  "discovery_version": "0.1",
+  "documents": [
+    {
+      "extensions": {},
+      "id": "document.amarel.rrfuse.measure-kendall-tau",
+      "language": "und",
+      "source_digest": "sha256:8dbe55e289d6de8d8bfd6977b3d5c2bdd8981a486754c4eed26297a77d352c5d",
+      "targets": [
+        "node",
+        "inputs",
+        "outputs"
+      ],
+      "text": "Compute Kendall tau agreement between two rankings of the same items. Generated from the published repository https://github.com/Amarel-Taylor-Scott/rrfuse by nodepacker."
+    }
+  ],
+  "domains": [
+    "amarel.portfolio"
+  ],
+  "extensions": {
+    "amarel.maturity": "published",
+    "amarel.source-repo": "https://github.com/Amarel-Taylor-Scott/rrfuse"
+  },
+  "node_id": "amarel.rrfuse.measure-kendall-tau",
+  "node_spec_digest": "sha256:8dbe55e289d6de8d8bfd6977b3d5c2bdd8981a486754c4eed26297a77d352c5d",
+  "node_version": "1.0.0",
+  "ports": [
+    {
+      "concepts": [],
+      "description": "First best-first ranking.",
+      "direction": "input",
+      "examples": [],
+      "port_name": "ranking_a"
+    },
+    {
+      "concepts": [],
+      "description": "Second best-first ranking.",
+      "direction": "input",
+      "examples": [],
+      "port_name": "ranking_b"
+    },
+    {
+      "concepts": [],
+      "description": "Kendall tau in [-1, 1].",
+      "direction": "output",
+      "examples": [],
+      "port_name": "score"
+    }
+  ],
+  "purposes": [
+    "Compute Kendall tau agreement between two rankings of the same items."
+  ],
+  "solutions": [
+    "Reuse this published portfolio primitive inside a typed solution graph."
+  ],
+  "summary": "Compute Kendall tau agreement between two rankings of the same items.",
+  "tags": [
+    "license.mit",
+    "runtime.python",
+    "dependency-free"
+  ],
+  "title": "Measure Kendall Tau"
+}

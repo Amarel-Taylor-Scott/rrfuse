@@ -1,0 +1,38 @@
+[
+  {
+    "inputs": {
+      "ranking": [
+        "a",
+        "b",
+        "c"
+      ],
+      "relevance": {
+        "a": 3.0,
+        "b": 2.0,
+        "c": 0.0
+      }
+    },
+    "parameters": {
+      "k": 10
+    },
+    "expect": 1.0
+  },
+  {
+    "inputs": {
+      "ranking": [
+        "c",
+        "b",
+        "a"
+      ],
+      "relevance": {
+        "a": 3.0,
+        "b": 2.0,
+        "c": 0.0
+      }
+    },
+    "parameters": {
+      "k": 5
+    },
+    "expect": 0.6480409554829326
+  }
+]

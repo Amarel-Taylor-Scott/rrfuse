@@ -1,0 +1,62 @@
+{
+  "actions": [
+    "ranking.fuse-reciprocal"
+  ],
+  "aliases": [
+    "ranking fuse reciprocal"
+  ],
+  "discovery_version": "0.1",
+  "documents": [
+    {
+      "extensions": {},
+      "id": "document.amarel.rrfuse.fuse-rrf",
+      "language": "und",
+      "source_digest": "sha256:2adb6e7d17ebdc58aa582e18694bb735a1c57df9cc0b7a10db45fa2cda03024b",
+      "targets": [
+        "node",
+        "inputs",
+        "outputs"
+      ],
+      "text": "Fuse best-first rankings by reciprocal rank without assuming comparable score scales. Generated from the published repository https://github.com/Amarel-Taylor-Scott/rrfuse by nodepacker."
+    }
+  ],
+  "domains": [
+    "amarel.portfolio"
+  ],
+  "extensions": {
+    "amarel.maturity": "published",
+    "amarel.source-repo": "https://github.com/Amarel-Taylor-Scott/rrfuse"
+  },
+  "node_id": "amarel.rrfuse.fuse-rrf",
+  "node_spec_digest": "sha256:2adb6e7d17ebdc58aa582e18694bb735a1c57df9cc0b7a10db45fa2cda03024b",
+  "node_version": "1.0.0",
+  "ports": [
+    {
+      "concepts": [],
+      "description": "Best-first ranked item lists, one per ranker.",
+      "direction": "input",
+      "examples": [],
+      "port_name": "rankings"
+    },
+    {
+      "concepts": [],
+      "description": "Fused item/score records, best first.",
+      "direction": "output",
+      "examples": [],
+      "port_name": "ranking"
+    }
+  ],
+  "purposes": [
+    "Fuse best-first rankings by reciprocal rank without assuming comparable score scales."
+  ],
+  "solutions": [
+    "Reuse this published portfolio primitive inside a typed solution graph."
+  ],
+  "summary": "Fuse best-first rankings by reciprocal rank without assuming comparable score scales.",
+  "tags": [
+    "license.mit",
+    "runtime.python",
+    "dependency-free"
+  ],
+  "title": "Fuse Rrf"
+}

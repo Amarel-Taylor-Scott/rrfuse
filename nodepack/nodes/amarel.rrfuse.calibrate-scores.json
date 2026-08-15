@@ -1,0 +1,71 @@
+{
+  "capabilities": [
+    "scores.calibrate"
+  ],
+  "description": "Normalize raw scores onto a common footing with an explicit method.",
+  "determinism": "deterministic",
+  "effects": [],
+  "entrypoint": "rrfuse.ung_nodes:calibrate_scores",
+  "failure_modes": [
+    {
+      "code": "scores.unknown-method",
+      "description": "method must be zscore, minmax, or rank.",
+      "retryable": false
+    }
+  ],
+  "id": "amarel.rrfuse.calibrate-scores",
+  "idempotency": "idempotent",
+  "implementation_digest": "sha256:cd21242dbe101f31e5e69e31690345a3a7ee826fa798d1e0621b1ce851fd44ca",
+  "inputs": [
+    {
+      "cardinality": "one",
+      "description": "Raw scores from one ranker.",
+      "name": "scores",
+      "type": {
+        "id": "amarel.numbers",
+        "media_type": "application/json",
+        "schema_digest": "",
+        "units": "",
+        "version": "1"
+      }
+    }
+  ],
+  "invariants": [],
+  "model_version": "0.2",
+  "outputs": [
+    {
+      "cardinality": "one",
+      "description": "Calibrated scores in input order.",
+      "name": "scores",
+      "type": {
+        "id": "amarel.numbers",
+        "media_type": "application/json",
+        "schema_digest": "",
+        "units": "",
+        "version": "1"
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "choices": [
+        "zscore",
+        "minmax",
+        "rank"
+      ],
+      "default": "zscore",
+      "description": "Calibration policy.",
+      "name": "method",
+      "required": false,
+      "value_type": "string"
+    }
+  ],
+  "permissions": [],
+  "postconditions": [],
+  "preconditions": [],
+  "resources": [],
+  "runtime": "python",
+  "source": "rrfuse/ung_nodes.py",
+  "verifier": "",
+  "version": "1.0.0"
+}

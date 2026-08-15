@@ -1,0 +1,62 @@
+{
+  "actions": [
+    "ranking.pareto-front"
+  ],
+  "aliases": [
+    "ranking pareto front"
+  ],
+  "discovery_version": "0.1",
+  "documents": [
+    {
+      "extensions": {},
+      "id": "document.amarel.rrfuse.pareto-front",
+      "language": "und",
+      "source_digest": "sha256:fae25315de671d49c11f903513bd5ec5f1c491990245847fe13cad9f51015ece",
+      "targets": [
+        "node",
+        "inputs",
+        "outputs"
+      ],
+      "text": "Expose the nondominated item front across multiple rankers. Generated from the published repository https://github.com/Amarel-Taylor-Scott/rrfuse by nodepacker."
+    }
+  ],
+  "domains": [
+    "amarel.portfolio"
+  ],
+  "extensions": {
+    "amarel.maturity": "published",
+    "amarel.source-repo": "https://github.com/Amarel-Taylor-Scott/rrfuse"
+  },
+  "node_id": "amarel.rrfuse.pareto-front",
+  "node_spec_digest": "sha256:fae25315de671d49c11f903513bd5ec5f1c491990245847fe13cad9f51015ece",
+  "node_version": "1.0.0",
+  "ports": [
+    {
+      "concepts": [],
+      "description": "Best-first ranked item lists, one per ranker.",
+      "direction": "input",
+      "examples": [],
+      "port_name": "rankings"
+    },
+    {
+      "concepts": [],
+      "description": "Nondominated items, stable by best summed rank.",
+      "direction": "output",
+      "examples": [],
+      "port_name": "items"
+    }
+  ],
+  "purposes": [
+    "Expose the nondominated item front across multiple rankers."
+  ],
+  "solutions": [
+    "Reuse this published portfolio primitive inside a typed solution graph."
+  ],
+  "summary": "Expose the nondominated item front across multiple rankers.",
+  "tags": [
+    "license.mit",
+    "runtime.python",
+    "dependency-free"
+  ],
+  "title": "Pareto Front"
+}

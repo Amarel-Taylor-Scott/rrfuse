@@ -1,0 +1,62 @@
+{
+  "actions": [
+    "scores.calibrate"
+  ],
+  "aliases": [
+    "scores calibrate"
+  ],
+  "discovery_version": "0.1",
+  "documents": [
+    {
+      "extensions": {},
+      "id": "document.amarel.rrfuse.calibrate-scores",
+      "language": "und",
+      "source_digest": "sha256:e887fb5cc9b90b2cd3c3e6e704f2a42339b6d49c766ad1d4147d2b00b963783b",
+      "targets": [
+        "node",
+        "inputs",
+        "outputs"
+      ],
+      "text": "Normalize raw scores onto a common footing with an explicit method. Generated from the published repository https://github.com/Amarel-Taylor-Scott/rrfuse by nodepacker."
+    }
+  ],
+  "domains": [
+    "amarel.portfolio"
+  ],
+  "extensions": {
+    "amarel.maturity": "published",
+    "amarel.source-repo": "https://github.com/Amarel-Taylor-Scott/rrfuse"
+  },
+  "node_id": "amarel.rrfuse.calibrate-scores",
+  "node_spec_digest": "sha256:e887fb5cc9b90b2cd3c3e6e704f2a42339b6d49c766ad1d4147d2b00b963783b",
+  "node_version": "1.0.0",
+  "ports": [
+    {
+      "concepts": [],
+      "description": "Raw scores from one ranker.",
+      "direction": "input",
+      "examples": [],
+      "port_name": "scores"
+    },
+    {
+      "concepts": [],
+      "description": "Calibrated scores in input order.",
+      "direction": "output",
+      "examples": [],
+      "port_name": "scores"
+    }
+  ],
+  "purposes": [
+    "Normalize raw scores onto a common footing with an explicit method."
+  ],
+  "solutions": [
+    "Reuse this published portfolio primitive inside a typed solution graph."
+  ],
+  "summary": "Normalize raw scores onto a common footing with an explicit method.",
+  "tags": [
+    "license.mit",
+    "runtime.python",
+    "dependency-free"
+  ],
+  "title": "Calibrate Scores"
+}

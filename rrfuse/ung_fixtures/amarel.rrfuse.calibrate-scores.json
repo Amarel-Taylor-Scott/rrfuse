@@ -1,0 +1,49 @@
+[
+  {
+    "inputs": {
+      "scores": [
+        1.0,
+        2.0,
+        3.0
+      ]
+    },
+    "parameters": {
+      "method": "zscore"
+    },
+    "expect": [
+      -1.224744871391589,
+      0.0,
+      1.224744871391589
+    ]
+  },
+  {
+    "inputs": {
+      "scores": [
+        10.0,
+        20.0
+      ]
+    },
+    "parameters": {
+      "method": "minmax"
+    },
+    "expect": [
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "inputs": {
+      "scores": [
+        0.1,
+        0.9
+      ]
+    },
+    "parameters": {
+      "method": "rank"
+    },
+    "expect": [
+      0.5,
+      1.0
+    ]
+  }
+]

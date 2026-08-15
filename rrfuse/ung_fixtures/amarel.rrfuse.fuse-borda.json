@@ -1,0 +1,49 @@
+[
+  {
+    "inputs": {
+      "rankings": [
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        [
+          "b",
+          "a",
+          "c"
+        ]
+      ]
+    },
+    "parameters": {},
+    "expect": [
+      {
+        "item": "a",
+        "score": 5.0
+      },
+      {
+        "item": "b",
+        "score": 5.0
+      },
+      {
+        "item": "c",
+        "score": 2.0
+      }
+    ]
+  },
+  {
+    "inputs": {
+      "rankings": [
+        [
+          "only"
+        ]
+      ]
+    },
+    "parameters": {},
+    "expect": [
+      {
+        "item": "only",
+        "score": 1.0
+      }
+    ]
+  }
+]

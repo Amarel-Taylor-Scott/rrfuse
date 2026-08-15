@@ -1,0 +1,34 @@
+[
+  {
+    "inputs": {
+      "ranking_a": [
+        "a",
+        "b",
+        "c"
+      ],
+      "ranking_b": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "parameters": {},
+    "expect": 1.0
+  },
+  {
+    "inputs": {
+      "ranking_a": [
+        "a",
+        "b",
+        "c"
+      ],
+      "ranking_b": [
+        "c",
+        "b",
+        "a"
+      ]
+    },
+    "parameters": {},
+    "expect": -1.0
+  }
+]

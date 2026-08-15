@@ -1,0 +1,62 @@
+{
+  "actions": [
+    "ranking.fuse-borda"
+  ],
+  "aliases": [
+    "ranking fuse borda"
+  ],
+  "discovery_version": "0.1",
+  "documents": [
+    {
+      "extensions": {},
+      "id": "document.amarel.rrfuse.fuse-borda",
+      "language": "und",
+      "source_digest": "sha256:71128b0fc31e6b3a98213cd5b654bf6dcd1f2835d9fa1d82d0e971d58a3853e0",
+      "targets": [
+        "node",
+        "inputs",
+        "outputs"
+      ],
+      "text": "Fuse best-first rankings by deterministic Borda count. Generated from the published repository https://github.com/Amarel-Taylor-Scott/rrfuse by nodepacker."
+    }
+  ],
+  "domains": [
+    "amarel.portfolio"
+  ],
+  "extensions": {
+    "amarel.maturity": "published",
+    "amarel.source-repo": "https://github.com/Amarel-Taylor-Scott/rrfuse"
+  },
+  "node_id": "amarel.rrfuse.fuse-borda",
+  "node_spec_digest": "sha256:71128b0fc31e6b3a98213cd5b654bf6dcd1f2835d9fa1d82d0e971d58a3853e0",
+  "node_version": "1.0.0",
+  "ports": [
+    {
+      "concepts": [],
+      "description": "Best-first ranked item lists, one per ranker.",
+      "direction": "input",
+      "examples": [],
+      "port_name": "rankings"
+    },
+    {
+      "concepts": [],
+      "description": "Fused item/score records, best first.",
+      "direction": "output",
+      "examples": [],
+      "port_name": "ranking"
+    }
+  ],
+  "purposes": [
+    "Fuse best-first rankings by deterministic Borda count."
+  ],
+  "solutions": [
+    "Reuse this published portfolio primitive inside a typed solution graph."
+  ],
+  "summary": "Fuse best-first rankings by deterministic Borda count.",
+  "tags": [
+    "license.mit",
+    "runtime.python",
+    "dependency-free"
+  ],
+  "title": "Fuse Borda"
+}

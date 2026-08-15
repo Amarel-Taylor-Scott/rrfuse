@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "annotations": {
+        "org.opencontainers.image.title": "rrfuse.ung_nodes:fuse_rrf"
+      },
+      "digest": "sha256:7021d040d3d6a59151807f7f731058b10b9c1d1a1304ebb8899941f9413493e4",
+      "media_type": "text/x-python",
+      "name": "artifact.amarel.rrfuse.fuse-rrf",
+      "uri": "python://rrfuse.ung_nodes:fuse_rrf"
+    },
+    {
+      "annotations": {
+        "org.opencontainers.image.title": "rrfuse.ung_nodes:fuse_borda"
+      },
+      "digest": "sha256:02f419629787e60e140c15c0096346ebc2ab47088b04ed11d4a6576d646c8ce5",
+      "media_type": "text/x-python",
+      "name": "artifact.amarel.rrfuse.fuse-borda",
+      "uri": "python://rrfuse.ung_nodes:fuse_borda"
+    },
+    {
+      "annotations": {
+        "org.opencontainers.image.title": "rrfuse.ung_nodes:rank_pareto_front"
+      },
+      "digest": "sha256:cf7ec4bd574c672a4c62b47ec8a50feb008e17e8027a6f5c0e2963a4ba9bff32",
+      "media_type": "text/x-python",
+      "name": "artifact.amarel.rrfuse.pareto-front",
+      "uri": "python://rrfuse.ung_nodes:rank_pareto_front"
+    },
+    {
+      "annotations": {
+        "org.opencontainers.image.title": "rrfuse.ung_nodes:calibrate_scores"
+      },
+      "digest": "sha256:cd21242dbe101f31e5e69e31690345a3a7ee826fa798d1e0621b1ce851fd44ca",
+      "media_type": "text/x-python",
+      "name": "artifact.amarel.rrfuse.calibrate-scores",
+      "uri": "python://rrfuse.ung_nodes:calibrate_scores"
+    },
+    {
+      "annotations": {
+        "org.opencontainers.image.title": "rrfuse.ung_nodes:measure_ndcg"
+      },
+      "digest": "sha256:4f418551eb0abfee59569f50b0278af50d47e0d307a335160aa3737017c8d357",
+      "media_type": "text/x-python",
+      "name": "artifact.amarel.rrfuse.measure-ndcg",
+      "uri": "python://rrfuse.ung_nodes:measure_ndcg"
+    },
+    {
+      "annotations": {
+        "org.opencontainers.image.title": "rrfuse.ung_nodes:measure_kendall_tau"
+      },
+      "digest": "sha256:abfe14f4cdd217d357985d710ebf0dde33ac0aa22bbd87f93639941275c7ae20",
+      "media_type": "text/x-python",
+      "name": "artifact.amarel.rrfuse.measure-kendall-tau",
+      "uri": "python://rrfuse.ung_nodes:measure_kendall_tau"
+    }
+  ],
+  "dependencies": [],
+  "description": "UNG node pack generated from the rrfuse repository's ung_nodes adapter registry (6 nodes, 10 explicit candidates).",
+  "descriptor_digests": [
+    "sha256:73d720297302ea14c7aa68d91a65f9ea9850b8fb08a5c4eb777ac88800cd9f5a",
+    "sha256:f3bead7885ee085b1c48176b5342f4512b7af5ade0e2f5e1ad28b741eff0b447",
+    "sha256:fd8d83efa5da1e0c7eb8ba4b40c1dcdcffc9e96e08f9679020c0f25bfa6478f9",
+    "sha256:7a26efd1a256971ecbb6c139021b5a193e5aa250bde987ed854f591abc92baa9",
+    "sha256:6647c1aeda1b394121685e07028c96f7ea926f4e2ee0194333a743af8f6a2c9f",
+    "sha256:eaf36f045e2770804cb7b4cc226ae8dc6956da85b6c8f4e7b58d9a3601e83aaf"
+  ],
+  "discovery_version": "0.1",
+  "embedding_record_digests": [],
+  "extensions": {
+    "amarel.adapter-spec": "ADAPTER_SPEC.md",
+    "amarel.generator": "nodepacker",
+    "amarel.maturity": "published",
+    "amarel.source-repo": "https://github.com/Amarel-Taylor-Scott/rrfuse"
+  },
+  "id": "amarel.rrfuse-node-pack",
+  "license": "MIT",
+  "node_spec_digests": [
+    "sha256:2adb6e7d17ebdc58aa582e18694bb735a1c57df9cc0b7a10db45fa2cda03024b",
+    "sha256:71128b0fc31e6b3a98213cd5b654bf6dcd1f2835d9fa1d82d0e971d58a3853e0",
+    "sha256:fae25315de671d49c11f903513bd5ec5f1c491990245847fe13cad9f51015ece",
+    "sha256:e887fb5cc9b90b2cd3c3e6e704f2a42339b6d49c766ad1d4147d2b00b963783b",
+    "sha256:ff3ebaa818002d6a1f62d7a4d8ac4c5887e9605d1910b22281984970f1567ae1",
+    "sha256:8dbe55e289d6de8d8bfd6977b3d5c2bdd8981a486754c4eed26297a77d352c5d"
+  ],
+  "source": "https://github.com/Amarel-Taylor-Scott/rrfuse",
+  "version": "0.1.0"
+}

@@ -1,0 +1,76 @@
+{
+  "capabilities": [
+    "ranking.measure-ndcg"
+  ],
+  "description": "Compute normalized discounted cumulative gain at a declared cutoff.",
+  "determinism": "deterministic",
+  "effects": [],
+  "entrypoint": "rrfuse.ung_nodes:measure_ndcg",
+  "failure_modes": [],
+  "id": "amarel.rrfuse.measure-ndcg",
+  "idempotency": "idempotent",
+  "implementation_digest": "sha256:4f418551eb0abfee59569f50b0278af50d47e0d307a335160aa3737017c8d357",
+  "inputs": [
+    {
+      "cardinality": "one",
+      "description": "Best-first item ranking to score.",
+      "name": "ranking",
+      "type": {
+        "id": "amarel.strings",
+        "media_type": "application/json",
+        "schema_digest": "",
+        "units": "",
+        "version": "1"
+      }
+    },
+    {
+      "cardinality": "one",
+      "description": "Item to graded relevance mapping.",
+      "name": "relevance",
+      "type": {
+        "id": "amarel.relevance",
+        "media_type": "application/json",
+        "schema_digest": "",
+        "units": "",
+        "version": "1"
+      }
+    }
+  ],
+  "invariants": [],
+  "model_version": "0.2",
+  "outputs": [
+    {
+      "cardinality": "one",
+      "description": "nDCG@k in [0, 1].",
+      "name": "score",
+      "type": {
+        "id": "amarel.number",
+        "media_type": "application/json",
+        "schema_digest": "",
+        "units": "",
+        "version": "1"
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "choices": [
+        5,
+        10
+      ],
+      "default": 10,
+      "description": "Rank cutoff.",
+      "name": "k",
+      "required": false,
+      "value_type": "integer"
+    }
+  ],
+  "permissions": [],
+  "postconditions": [],
+  "preconditions": [],
+  "resources": [],
+  "runtime": "python",
+  "source": "rrfuse/ung_nodes.py",
+  "verifier": "",
+  "version": "1.0.0"
+}
