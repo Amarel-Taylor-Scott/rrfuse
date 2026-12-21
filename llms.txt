@@ -1,0 +1,20 @@
+# rrfuse
+
+> Pure-stdlib rank-fusion and retrieval evaluation micro-library providing scale-invariant Reciprocal Rank Fusion (RRF), Pareto nondominated rank frontiers, Borda/CombSUM/CombMNZ baselines, score calibration (`zscore`, `minmax`, `rank`), and nDCG@k / Kendall-tau metrics.
+
+## Core Documentation & Modules
+
+- [README.md](README.md): Overview, empirical scale-invariance benchmark (`rrfuse demo`), Python API table, guarantees, and limitations.
+- [SKILL.md](SKILL.md): Agent skill quickstart, continuous 0-100 Analog Signal Strength and Contention calibration notes, and guardrails.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Foundational RRF, CombSUM/CombMNZ, Borda, Pareto, nDCG, and Kendall-tau citations.
+- [LICENSE](LICENSE): MIT License.
+- [rrfuse/core.py](rrfuse/core.py): `reciprocal_rank_fusion`, `pareto_front`, `borda_fusion`, `combsum`, `combmnz`, `calibrate`, `ndcg_at_k`, `kendall_tau`.
+- [rrfuse/validate.py](rrfuse/validate.py): Reproducible synthetic scale-invariance and null-control verification scenarios.
+- [rrfuse/cli.py](rrfuse/cli.py): Command-line runner (`rrfuse demo`).
+
+## Related Open-Core & Hosted Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib composable Analog 0-100 Epistemic Org Brain generator with 37+ CLI subcommands, Obsidian vault sync, and STDIO + HTTP `/mcp/v1` MCP server.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based Analog 0-100 Confidence, Signal Strength, and Contention playgrounds.
+- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader): Evaluate organizational policy contention on continuous 0-100 epistemic scales.
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing): Managed Analog Org Brain and Policy Contradiction Shield tiers.
