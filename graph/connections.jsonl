@@ -1,0 +1,17 @@
+{"from": "github:Amarel-Taylor-Scott/rrfuse", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/README.md#attribution--prior-art", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/README.md#guarantees-each-mapped-to-a-test", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/README.md#limitations", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/README.md#related-open-core--hosted-ecosystem", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/README.md#what-the-honest-study-shows", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/README.md#why-rank-fusion", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/SKILL.md", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/nodepack", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/rrfuse", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/rrfuse/__init__.py", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/rrfuse/__main__.py", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/rrfuse/cli.py", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/rrfuse/core.py", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/rrfuse/ung_nodes.py", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/rrfuse/validate.py", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/rrfuse/tests", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
